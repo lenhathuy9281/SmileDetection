@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">SmileDetection</string>
+    <string name="smile_prompt">Cười để đăng nhập</string>
+    <string name="country_id_title">COUNTRY ID</string>
+    <string name="country_vietnam">Việt Nam</string>
+    <string name="sign_in">SIGN IN</string>
+    <string name="later">LATER</string>
+    <string name="avatar_content_description">Avatar</string>
+    <string name="camera_permission_denied">Không có quyền camera nên không thể đăng nhập bằng nụ cười</string>
+    <string name="no_camera_permission">Không có quyền camera</string>
+    <string name="smile_detected">Đã nhận diện nụ cười. Đang đăng nhập...</string>
+    <string name="login_success">Login thành công</string>
+</resources>
